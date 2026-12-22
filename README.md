@@ -4,7 +4,7 @@ The notice board for your street. Ask a neighbor for a hand, or offer yours.
 
 Built for the Plus Mobile Hackathon.
 
-**Live demo:** _add your Vercel URL here_
+**Live demo:** https://voisin-sooty.vercel.app
 
 ## What it does
 
@@ -64,6 +64,7 @@ them to Supabase over its REST API, and checks for neighbors' changes every few 
   can post, reply and remove notes. A real deployment would need sign-in and
   per-author rules.
 - No push notifications yet: the board refreshes while it is open.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
