@@ -1,0 +1,12 @@
+{
+  "name": "Voisin",
+  "short_name": "Voisin",
+  "description": "The notice board for your street. Ask a neighbor for a hand or offer yours.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#e9efe9",
+  "theme_color": "#0f4c3a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
